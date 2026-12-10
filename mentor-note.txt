@@ -1,0 +1,22 @@
+Day 17 – Mentor Check-in
+
+Completed:
+- Created project status table.
+- Tested important project pages.
+- Added project documentation.
+- Worked on Loading, Empty and Error states.
+
+Working On:
+- Improving project features.
+- Testing website functionality.
+
+Blockers:
+- Need guidance to improve API testing.
+
+Feedback Needed:
+- Please review my project and suggest improvements.
+
+Next Steps:
+- Complete pending MVP features.
+- Fix any issues.
+- Update and submit GitHub repository.
