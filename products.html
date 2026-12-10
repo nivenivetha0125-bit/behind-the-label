@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Explorer | Behind The Label</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="botanical-page">
+
+<header class="navbar">
+    <a href="index.html" class="logo">B<span>.</span> BEHIND THE LABEL</a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html" class="active">Products</a>
+        <a href="discovery.html">Discover</a>
+    </nav>
+    <a href="index.html" class="nav-btn">Home ↗</a>
+</header>
+
+<section class="page-hero">
+    <span class="eyebrow">THE PRODUCT LIBRARY</span>
+    <h1>Choose Your Product.</h1>
+    <p>
+        Every product has a story waiting to be discovered.
+        Select an everyday product and explore its hidden journey.
+    </p>
+</section>
+
+<section class="page-content">
+
+    <div class="product-heading">
+        <h2>Explore Everyday Products</h2>
+        <p>Select one product to begin its journey.</p>
+    </div>
+
+    <div class="product-grid">
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600" alt="Coffee">
+            <div class="product-info">
+                <span class="product-category">FOOD & BEVERAGE</span>
+                <h3>Coffee</h3>
+                <p>From coffee farms to your morning cup.</p>
+                <div class="api-summary" id="api-Coffee">
+                 Loading live product information...
+            </div>
+                <button onclick="selectProduct('Coffee')">Explore Journey →</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://abrikon.com/_next/image?q=75&url=https%3A%2F%2Fapi.abrikon.com%2Fstorage%2Fnews%2F17164675481.webp&w=2048"
+                alt="Chocolate bar with cocoa beans">
+            <div class="product-info">
+                <span class="product-category">FOOD & BEVERAGE</span>
+                <h3>Chocolate</h3>
+                <p>Discover the journey of cocoa beans.</p>
+                <div class="api-summary" id="api-Chocolate">
+                Loading live product information...
+            </div>
+                <button onclick="selectProduct('Chocolate')">Explore Journey →</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600" alt="T-shirt">
+            <div class="product-info">
+                <span class="product-category">FASHION</span>
+                <h3>Cotton T-Shirt</h3>
+                <p>From cotton fields to your wardrobe.</p>
+                <div class="api-summary" id="api-Cotton-T-Shirt">
+                Loading live product information...
+            </div>
+                <button onclick="selectProduct('Cotton T-Shirt')">Explore Journey →</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600" alt="Smartphone">
+            <div class="product-info">
+                <span class="product-category">TECHNOLOGY</span>
+                <h3>Smartphone</h3>
+                <p>Explore the materials behind your device.</p>
+                <div class="api-summary" id="api-Smartphone">
+                 Loading live product information...
+            </div>
+                <button onclick="selectProduct('Smartphone')">Explore Journey →</button>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="next-actions">
+        <a href="index.html">← Previous: Home</a>
+        <a href="origin.html">Next: Product Origin →</a>
+    </div>
+
+</section>
+
+<footer class="footer">
+    <div class="logo">B<span>.</span> BEHIND THE LABEL</div>
+    <p>Discover the story behind everyday products.</p>
+    <p>© 2026 Behind The Label</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

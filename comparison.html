@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Comparison | Behind The Label</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="botanical-page">
+
+<header class="navbar">
+    <a href="index.html" class="logo">B<span>.</span> BEHIND THE LABEL</a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="discovery.html">Discover</a>
+    </nav>
+    <a href="impact.html" class="nav-btn">Impact ↗</a>
+</header>
+
+<section class="page-hero">
+    <span class="eyebrow">CHAPTER 05 — THE COMPARISON</span>
+    <h1>Two Products. Different Stories.</h1>
+    <p>Compare everyday products and explore how their environmental footprints differ.</p>
+</section>
+
+<section class="page-content">
+
+    <div class="compare-intro">
+        <span class="eyebrow">SMART PRODUCT COMPARISON</span>
+        <h2>Which Product Has a Lower Impact?</h2>
+        <p>Select any two products to see their illustrative environmental indicators side by side.</p>
+    </div>
+
+    <div class="compare-controls">
+        <div>
+            <label for="productOne">First Product</label>
+            <select id="productOne">
+                <option value="Coffee">Coffee</option>
+                <option value="Chocolate">Chocolate</option>
+                <option value="Cotton T-Shirt">Cotton T-Shirt</option>
+                <option value="Smartphone">Smartphone</option>
+            </select>
+        </div>
+
+        <div class="vs-circle">VS</div>
+
+        <div>
+            <label for="productTwo">Second Product</label>
+            <select id="productTwo">
+                <option value="Chocolate">Chocolate</option>
+                <option value="Coffee">Coffee</option>
+                <option value="Cotton T-Shirt">Cotton T-Shirt</option>
+                <option value="Smartphone">Smartphone</option>
+            </select>
+        </div>
+    </div>
+
+    <button class="compare-btn" onclick="compareProducts()">
+        Compare Products →
+    </button>
+
+    <div id="comparisonResult" class="comparison-result" aria-live="polite">
+
+        <div class="comparison-heading">
+            <h2>Environmental Comparison</h2>
+            <p>Illustrative indicators, not verified measurements.</p>
+        </div>
+
+        <div class="comparison-grid">
+
+            <div class="comparison-product">
+                <h3 id="compareNameOne">Coffee</h3>
+                <div class="comparison-metric">
+                    <span>Water Usage</span>
+                    <strong id="waterOne">High</strong>
+                </div>
+                <div class="comparison-metric">
+                    <span>Energy Usage</span>
+                    <strong id="energyOne">Medium</strong>
+                </div>
+                <div class="comparison-metric">
+                    <span>Carbon Emissions</span>
+                    <strong id="carbonOne">Medium</strong>
+                </div>
+                <div class="comparison-metric">
+                    <span>Waste Generation</span>
+                    <strong id="wasteOne">Medium</strong>
+                </div>
+            </div>
+
+            <div class="comparison-product">
+                <h3 id="compareNameTwo">Chocolate</h3>
+                <div class="comparison-metric">
+                    <span>Water Usage</span>
+                    <strong id="waterTwo">High</strong>
+                </div>
+                <div class="comparison-metric">
+                    <span>Energy Usage</span>
+                    <strong id="energyTwo">Medium</strong>
+                </div>
+                <div class="comparison-metric">
+                    <span>Carbon Emissions</span>
+                    <strong id="carbonTwo">Medium</strong>
+                </div>
+                <div class="comparison-metric">
+                    <span>Waste Generation</span>
+                    <strong id="wasteTwo">Medium</strong>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="comparison-summary">
+            <h3>🔍 Comparison Insight</h3>
+            <p id="comparisonInsight">Select products and click Compare to see the result.</p>
+        </div>
+
+    </div>
+
+    <div class="comparison-note">
+        <strong>Remember:</strong>
+        <p>Environmental impact depends on the product's source, manufacturer, production process, transport and disposal method. These demo ratings are for learning purposes only.</p>
+    </div>
+
+    <div class="next-actions">
+        <a href="impact.html">← Previous: Impact Analyzer</a>
+        <a href="discovery.html">Next: Discovery Hub →</a>
+    </div>
+
+</section>
+
+<footer class="footer">
+    <div class="logo">B<span>.</span> BEHIND THE LABEL</div>
+    <p>Discover the story behind everyday products.</p>
+    <p>© 2026 Behind The Label</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

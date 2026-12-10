@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discovery Hub | Behind The Label</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="botanical-page">
+
+<header class="navbar">
+    <a href="index.html" class="logo">B<span>.</span> BEHIND THE LABEL</a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="discovery.html" class="active">Discover</a>
+    </nav>
+    <a href="comparison.html" class="nav-btn">Compare ↗</a>
+</header>
+
+<section class="page-hero discovery-hero">
+    <span class="eyebrow">CHAPTER 06 — EXPLORE MORE</span>
+    <h1>Discover What Lies Beyond.</h1>
+    <p>Learn surprising facts, test your knowledge and save the products you want to explore.</p>
+</section>
+
+<section class="page-content">
+
+    <!-- FACTS SECTION -->
+
+    <div class="discovery-heading">
+        <span class="eyebrow">DID YOU KNOW?</span>
+        <h2>Interesting Product Facts</h2>
+        <p>Small facts that reveal the bigger story behind everyday products.</p>
+    </div>
+
+    <div class="facts-grid">
+
+        <div class="fact-card">
+            <div class="fact-icon">☕</div>
+            <span>COFFEE</span>
+            <h3>From Bean to Brew</h3>
+            <p>Coffee beans are actually seeds found inside coffee cherries.</p>
+        </div>
+
+        <div class="fact-card">
+            <div class="fact-icon">🍫</div>
+            <span>CHOCOLATE</span>
+            <h3>A Tropical Beginning</h3>
+            <p>Cocoa trees grow in warm tropical climates close to the equator.</p>
+        </div>
+
+        <div class="fact-card">
+            <div class="fact-icon">👕</div>
+            <span>COTTON</span>
+            <h3>Nature's Fibre</h3>
+            <p>Cotton fibres grow around the seeds inside cotton bolls.</p>
+        </div>
+
+        <div class="fact-card">
+            <div class="fact-icon">📱</div>
+            <span>SMARTPHONE</span>
+            <h3>More Than a Screen</h3>
+            <p>Smartphones contain many different materials sourced around the world.</p>
+        </div>
+
+    </div>
+
+    <!-- QUIZ SECTION -->
+
+    <div class="quiz-section">
+        <span class="eyebrow">TEST YOUR KNOWLEDGE</span>
+        <h2>How Much Do You Know?</h2>
+        <p>Answer these questions about the hidden journey of products.</p>
+
+        <div class="quiz-card">
+            <div class="quiz-top">
+                <span id="questionNumber">QUESTION 01 / 05</span>
+                <span id="quizScore">Score: 0</span>
+            </div>
+
+            <h3 id="quizQuestion">Loading question...</h3>
+
+            <div id="quizOptions" class="quiz-options"></div>
+
+            <p id="quizFeedback" class="quiz-feedback" aria-live="polite"></p>
+
+            <button id="nextQuestionBtn" class="quiz-next" onclick="nextQuestion()" disabled>
+                Next Question →
+            </button>
+
+            <div id="quizFinal" class="quiz-final" hidden>
+                <h3>Quiz Completed! 🎉</h3>
+                <p id="finalScore"></p>
+                <button onclick="restartQuiz()">Try Again</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- SAVED PRODUCTS -->
+
+    <div class="saved-section">
+        <span class="eyebrow">YOUR COLLECTION</span>
+        <h2>Saved Products</h2>
+        <p>Save products and come back to explore their stories anytime.</p>
+
+        <div class="save-controls">
+            <select id="saveProductSelect">
+                <option value="Coffee">Coffee</option>
+                <option value="Chocolate">Chocolate</option>
+                <option value="Cotton T-Shirt">Cotton T-Shirt</option>
+                <option value="Smartphone">Smartphone</option>
+            </select>
+
+            <button onclick="saveProduct()">+ Save Product</button>
+        </div>
+
+        <div id="savedProductsList" class="saved-products-list"></div>
+    </div>
+
+    <div class="next-actions">
+        <a href="comparison.html">← Previous: Comparison</a>
+        <a href="index.html">Back to Home →</a>
+    </div>
+
+</section>
+
+<footer class="footer">
+    <div class="logo">B<span>.</span> BEHIND THE LABEL</div>
+    <p>Discover the story behind everyday products.</p>
+    <p>© 2026 Behind The Label</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
