@@ -1,5 +1,5 @@
 
-# Behind the Label – Project Status
+Behind the Label – Project Status
 
 | Feature | Priority | Status | Done Means |
 
@@ -13,3 +13,8 @@
 | Comparison Page | Medium | Pending | Product comparison works |
 | Quiz | Medium | Pending | Quiz questions and answers work |
 | Saved Products | Medium | Pending | Users can save products |
+
+Future Improvements
+- Add new features in future versions.
+- Improve website performance and design.
+- Add more product information.
